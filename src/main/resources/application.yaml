@@ -21,3 +21,10 @@ spring:
     port: 5672
     username: guest
     password: guest
+
+QUEUE:
+  ticket-generation-queue
+EXCHANGE:
+  exchange.direct
+ROUTING_KEY:
+  ticket-generation
